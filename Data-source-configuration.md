@@ -67,7 +67,7 @@ AboutView(this.withInfo(Info())
 ```
 
 **Example**
-```json
+```javascript
 {
   "author": {
     "name": "Gianluca Fattarsi",
