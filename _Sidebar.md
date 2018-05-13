@@ -1,6 +1,7 @@
 **Wiki**
 * [[Home]]
 * [[Data source configuration]]
+* [[Internationalization]]
 * Sections
   - [[About this app section]]
   - [[Author section]]
