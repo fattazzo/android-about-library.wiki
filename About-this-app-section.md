@@ -7,6 +7,13 @@ This section display all information about your app:
 * **Title** from configured language
 * **Buttons** for configured url
 
+and can be shown or hidden in this way
+```java
+val aboutView = AboutView(this)
+        // others settings...
+        .withAppBox(true) // or false
+```
+
 The application must be contained in the project list of the data source and configured in this way:
 
 ```java
