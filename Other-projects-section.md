@@ -15,7 +15,7 @@ val aboutView = AboutView(this)
         .withOtherProjectsBox(true) // or false
 ```
 
-Title and description can be displayed in user prefered language. See internationalization page of wiki.
+Title and description can be displayed in user prefered language. See [[Internationalization]] page of wiki.
 
 ## Supported buttons
 
