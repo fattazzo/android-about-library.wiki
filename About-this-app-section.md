@@ -4,7 +4,7 @@
 This section display all information about your app:
 
 * **Icon**
-* **Title** from configured language, see Internationalization
+* **Title** from configured language, see [[Internationalization]]
 * **Buttons** for configured url
 
 and can be shown or hidden in this way
