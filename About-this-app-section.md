@@ -4,8 +4,8 @@
 This section display all information about your app:
 
 * **Icon**
-* **Title**
-* **Buttons**
+* **Title** from configured language
+* **Buttons** for configured url
 
 The application must be contained in the project list of the data source and configured in this way:
 
@@ -13,7 +13,7 @@ The application must be contained in the project list of the data source and con
 val aboutView = AboutView(this).withAppId("YOUR APP ID")
 ```
 
-Android tips:
+**Android tips:**
 For semplify you can use the application package as app id ad configure this section in this way in your activity:
 
 ```java
@@ -30,3 +30,34 @@ class AboutActivity : Activity() {
     }
 }
 ```
+
+### Additional buttons
+
+In addition to the standard buttons, additional custom buttons can be added easily. Here's how can add a button to view the application license:
+
+```java
+val licenceButton = AppButton()
+        .withText(R.string.licence)
+        .withDrawableResId(R.drawable.aboutlibrary_github)
+        .withAction(View.OnClickListener {
+            // Open licence dialog
+        })
+        .create()
+
+val aboutView = AboutView(this)
+        // others settings...
+        .withAdditionalAppButton(listOf(licenceButton))
+
+aboutView.create()
+```
+
+**AppButton available method configuration**
+
+| Method | Param | Description |
+| --- | --- | --- |
+| withText | ```Int``` | Set text with resource
+| withText | ```String``` | Set text from string
+| withDrawable | ```android.graphics.drawable.Drawable``` | Set left drawable |
+| withDrawableResId | ```Int``` | Set left drawable with resource |
+| withAction | ```View.OnClickListener``` | Action executed on button click |
+| create |   | Create the button and return as ```View``` |
