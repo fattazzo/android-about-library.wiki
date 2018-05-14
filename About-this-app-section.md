@@ -43,12 +43,11 @@ class AboutActivity : Activity() {
 In addition to the standard buttons, additional custom buttons can be added easily. Here's how can add a button to view the application license:
 
 ```java
-val licenseButton = AppButton()
-        .withText(R.string.license)
-        .withDrawableResId(R.drawable.license)
-        .withAction(View.OnClickListener {
+val licenseButton = AboutActionButton(this, View.OnClickListener {
             // Open license dialog
         })
+        .withText(R.string.license)
+        .withDrawableResId(R.drawable.license)
         .create()
 
 val aboutView = AboutView(this)
@@ -58,13 +57,4 @@ val aboutView = AboutView(this)
 aboutView.create()
 ```
 
-**AppButton available method configuration**
-
-| Method | Param | Description |
-| --- | --- | --- |
-| withText | ```Int``` | Set text with resource
-| withText | ```String``` | Set text from string
-| withDrawable | ```android.graphics.drawable.Drawable``` | Set left drawable |
-| withDrawableResId | ```Int``` | Set left drawable with resource |
-| withAction | ```View.OnClickListener``` | Action executed on button click |
-| create |   | Create the button and return as ```View``` |
+See [[Additional buttons]] page for more informations.

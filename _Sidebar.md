@@ -6,3 +6,4 @@
   - [[About this app section]]
   - [[Author section]]
   - [[Other projects section]]
+* [[Additional buttons]]

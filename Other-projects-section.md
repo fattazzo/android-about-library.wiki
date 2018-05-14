@@ -24,3 +24,7 @@ Title and description can be displayed in user prefered language. See [[Internat
 * Wiki
 * Apple Store
 * Website
+
+## Additional buttons
+
+See [[Additional buttons]] page for more informations.
