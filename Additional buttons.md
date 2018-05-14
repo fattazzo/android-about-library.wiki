@@ -24,6 +24,7 @@ The library provides 2 implementations of the AboutButton class
 ### ```AboutActionButton```
 
 Constructor parameters:
+
 | Param | Description |
 | --- | --- |
 | ```android.content.Context``` | Context |
@@ -32,6 +33,7 @@ Constructor parameters:
 ### ```AboutUrlButton```
 
 Constructor parameters:
+
 | Param | Description |
 | --- | --- |
 | ```android.content.Context``` | Context |
