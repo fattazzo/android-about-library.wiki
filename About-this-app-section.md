@@ -9,15 +9,15 @@ This section display all information about your app:
 
 and can be shown or hidden in this way
 ```java
-val aboutView = AboutView(this)
+val aboutViewBuilder = AboutViewBuilder()
         // others settings...
-        .withAppBox(true) // or false
+        .withAppBox(true) // default true
 ```
 
 The application must be contained in the project list of the data source and configured in this way:
 
 ```java
-val aboutView = AboutView(this).withAppId("YOUR APP ID")
+val aboutViewBuilder = AboutViewBuilder().withAppId("YOUR APP ID")
 ```
 
 **Android tips:**
@@ -29,11 +29,11 @@ class AboutActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        val aboutView = AboutView(this)
+        val aboutViewBuilder = AboutViewBuilder()
                 // others settings...
                 .withAppId(this.applicationContext.packageName)
 
-        setContentView(aboutView.create())
+        setContentView(aboutViewBuilder.build(this))
     }
 }
 ```
@@ -43,18 +43,19 @@ class AboutActivity : Activity() {
 In addition to the standard buttons, additional custom buttons can be added easily. Here's how can add a button to view the application license:
 
 ```java
-val licenseButton = AboutActionButton(this, View.OnClickListener {
-            // Open license dialog
-        })
-        .withText(R.string.license)
-        .withDrawableResId(R.drawable.license)
-        .create()
+val licenseButton = AboutButton(this)
+          .withText(R.string.license)
+          .withDrawable(R.drawable.license)
+          .withAction(View.OnClickListener {
+              // Open license dialog
+          })
+          .create()
 
-val aboutView = AboutView(this)
+val aboutViewBuilder = AboutViewBuilder()
         // others settings...
         .withAdditionalAppButton(listOf(licenseButton))
 
-aboutView.create()
+val aboutView = aboutViewBuilder.build(this)
 ```
 
 See [[Additional buttons]] page for more informations.

@@ -5,7 +5,7 @@ The AboutView can load all data in three ways:
 ### 1. From Url
 
 ```java
-AboutView(this.withInfoUrl(INFO_URL)
+AboutViewBuilder().withInfoUrl(INFO_URL).build(context)
 ```
 
 
@@ -23,13 +23,13 @@ val jsonString = "{
                       { project2}
                     ]
                   }"
-AboutView(this.withInfoJsonSring(jsonString)
+AboutViewBuilder().withInfoJsonSring(jsonString).build(context)
 ```
 
 ### 3. From ```Info``` object instance
 
 ```java
-AboutView(this.withInfo(Info())
+AboutViewBuilder().withInfo(Info()).build(context)
 ```
 
 ## JSON format
@@ -85,7 +85,7 @@ AboutView(this.withInfo(Info())
       "icon": "https://lh5.ggpht.com/a9f5u65dd-GgFGbLaDO5XauCNcjtJqOkSDqR_xDJ9vbT4MqutzLz0dfsWBtGBH2Ij6sq=h150",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gmail.fattazzo.meteo",
       "githubUrl": "https://github.com/fattazzo/meteo",
-      "wikiUrl": null,
+      "wikiUrl": "https://github.com/fattazzo/meteo/wiki",
       "appleStoreUrl": null,
       "websiteUrl": null,
       "i18n": [
@@ -103,8 +103,6 @@ AboutView(this.withInfo(Info())
     },
     {
       "id": "com.gmail.fattazzo.formula1world",
-      "title": "Total GP world",
-      "description": "Con Total GP world potrai avere tutte le informazioni sul mondo della formula 1 che ti servono: risultati, classifiche, calendario aggiornato e comparazioni dalla stagione 1950 fino ad oggi.",
       "icon": "https://raw.githubusercontent.com/wiki/fattazzo/total-gp-world/images/logo.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gmail.fattazzo.formula1world",
       "githubUrl": "https://github.com/fattazzo/total-gp-world",
@@ -121,6 +119,27 @@ AboutView(this.withInfo(Info())
           "lang": "it",
           "title": "Total GP world",
           "description": "Con Total GP world potrai avere tutte le informazioni sul mondo della formula 1 che ti servono: risultati, classifiche, calendario aggiornato e comparazioni dalla stagione 1950 fino ad oggi."
+        }
+      ]
+    },
+    {
+      "id": "com.gmail.fattazzo.aboutlibrary",
+      "icon": "https://raw.githubusercontent.com/wiki/fattazzo/android-about-library/images/info.png",
+      "playStoreUrl": null,
+      "githubUrl": "https://github.com/fattazzo/android-about-library",
+      "wikiUrl": "https://github.com/fattazzo/android-about-library/wiki",
+      "appleStoreUrl": null,
+      "websiteUrl": "https://fattazzo.github.io/android-about-library/",
+      "i18n": [
+        {
+          "lang": "default",
+          "title": "Android About Library",
+          "description": "The AboutLibraries library allows you to easily generate beautiful about view fully customizable with less effort and code"
+        },
+        {
+          "lang": "it",
+          "title": "Android About Library",
+          "description": "La libreria AboutLibraries permette di generare in modo semplice un pagina di about interamente customizzabile con poco sforzo e codice"
         }
       ]
     }

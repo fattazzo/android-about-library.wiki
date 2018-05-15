@@ -1,11 +1,12 @@
-In addition of the buttons created with the standard properties of the data source, custom buttons can be added for these sections:
+In addition of the buttons created with the standard properties of the data source, custom buttons can be added for any sections:
 
 **About this app**: ```.withAdditionalAppButton(buttons)```
 
+**Author**: ```.withAdditionalAuthorButtons(buttons)```
 
 **Other projects**: ```.withAdditionalProjectButtons(appId, buttons)```
 
-All buttons must be of type ```AboutButton```
+"About this app" and "Other projects" sections require ```AboutButton```, "Author" section require ```AboutFab```
 
 ### ```AboutButton``` available method configuration
 
@@ -17,24 +18,17 @@ All buttons must be of type ```AboutButton```
 | withBackgroundDark | ```Boolean``` | Enable dark background color |
 | withDrawable | ```android.graphics.drawable.Drawable``` | Set left drawable |
 | withDrawable | ```Int``` | Set left drawable with resource |
-| create |   | Create the view |
+| withAction |  ```View.OnClickListener``` | Action executed when the view is clicked |
+| withUrl | ```String``` | URL to open when the view is clicked |
+| create | | Create the view |
 
-The library provides 2 implementations of the AboutButton class
+### ```AboutFab``` available method configuration
 
-### ```AboutActionButton```
-
-Constructor parameters:
-
-| Param | Description |
-| --- | --- |
-| ```android.content.Context``` | Context |
-| ```View.OnClickListener``` | Action executed when the view is clicked |
-
-### ```AboutUrlButton```
-
-Constructor parameters:
-
-| Param | Description |
-| --- | --- |
-| ```android.content.Context``` | Context |
-| ```String``` | URL to open when the view is clicked |
+| Method | Param | Description |
+| --- | --- | --- |
+| withColor | ```Int``` | Set the FloatingActionButton color |
+| withDrawable | ```android.graphics.drawable.Drawable``` | Set left drawable |
+| withDrawable | ```Int``` | Set left drawable with resource |
+| withAction |  ```View.OnClickListener``` | Action executed when the view is clicked |
+| withUrl | ```String``` | URL to open when the view is clicked |
+| create | | Create the view |

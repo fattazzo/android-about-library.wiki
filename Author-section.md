@@ -8,9 +8,9 @@ This section display all information of ```Author``` class:
 
 and can be shown or hidden in this way
 ```java
-val aboutView = AboutView(this)
+val aboutViewBuilder = AboutViewBuilder()
         // others settings...
-        .withAuthorBox(true) // or false
+        .withAuthorBox(true) // default true
 ```
 
 ### Image profile
@@ -26,3 +26,23 @@ The profile image is generated with [Gravatar](https://it.gravatar.com) with the
 * Twitter
 * Google+
 * LinkedIn
+
+### Additional buttons
+
+Any ```AboutFab``` can be added as custom button with ```withAdditionalAuthorButtons```.
+
+```java
+val customButton = AboutFab(this)
+          .withColor(R.color.green)
+          .withDrawable(R.drawable.custom)
+          .withUrl(MY_CUSTOM_URL)
+          .create()
+
+val aboutViewBuilder = AboutViewBuilder()
+        // others settings...
+        .withAdditionalAuthorButtons(listOf(licenseButton))
+
+val aboutView = aboutViewBuilder.build(this)
+```
+
+See [[Additional buttons]] page for more informations.
