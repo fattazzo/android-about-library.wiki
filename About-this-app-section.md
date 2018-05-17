@@ -4,6 +4,7 @@
 This section display all information about your app:
 
 * **Icon**
+* **Image** If empty, default "blue wave" image is used
 * **Title** from configured language, see [[Internationalization]]
 * **Buttons** for configured url
 

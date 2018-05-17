@@ -51,6 +51,7 @@ AboutViewBuilder().withInfo(Info())
     "items": {
       "id": {"type": "string"}, #required
       "icon": {"type": "string"}, #required
+      "image": {"type": "string"},
       "playStoreUrl": {"type": "string"},
       "githubUrl": {"type": "string"},
       "wikiUrl": {"type": "string"},
@@ -83,6 +84,7 @@ AboutViewBuilder().withInfo(Info())
     {
       "id": "com.gmail.fattazzo.meteo",
       "icon": "https://lh5.ggpht.com/a9f5u65dd-GgFGbLaDO5XauCNcjtJqOkSDqR_xDJ9vbT4MqutzLz0dfsWBtGBH2Ij6sq=h150",
+      "image" : "https://lh5.ggpht.com/xpKYeB9Nmbv2ZLDLPJT52hIpVoAAbPLAm-_jCPSTuFutNynZ6WYujmkWXcFiQjcQTRk=h250",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gmail.fattazzo.meteo",
       "githubUrl": "https://github.com/fattazzo/meteo",
       "wikiUrl": "https://github.com/fattazzo/meteo/wiki",
@@ -104,6 +106,7 @@ AboutViewBuilder().withInfo(Info())
     {
       "id": "com.gmail.fattazzo.formula1world",
       "icon": "https://raw.githubusercontent.com/wiki/fattazzo/total-gp-world/images/logo.png",
+      "image" : "https://lh3.googleusercontent.com/-x9tE1XBxqvwgKc6G6Syq1jU_gzkdMYaFWFyyuW4xT-lhOJdoaBBaZyOzeshn-WD9mQ=h250",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gmail.fattazzo.formula1world",
       "githubUrl": "https://github.com/fattazzo/total-gp-world",
       "wikiUrl": "https://github.com/fattazzo/total-gp-world/wiki",
