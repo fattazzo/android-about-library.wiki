@@ -5,7 +5,7 @@ The AboutView can load all data in three ways:
 ### 1. From Url
 
 ```java
-AboutViewBuilder().withInfoUrl(INFO_URL).build(context)
+AboutViewBuilder().withInfoUrl(INFO_URL)
 ```
 
 
@@ -23,13 +23,13 @@ val jsonString = "{
                       { project2}
                     ]
                   }"
-AboutViewBuilder().withInfoJsonSring(jsonString).build(context)
+AboutViewBuilder().withInfoJsonSring(jsonString)
 ```
 
 ### 3. From ```Info``` object instance
 
 ```java
-AboutViewBuilder().withInfo(Info()).build(context)
+AboutViewBuilder().withInfo(Info())
 ```
 
 ## JSON format

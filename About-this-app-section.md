@@ -21,21 +21,12 @@ val aboutViewBuilder = AboutViewBuilder().withAppId("YOUR APP ID")
 ```
 
 **Android tips:**
-For semplify you can use the application package as app id ad configure this section in this way in your activity:
+For semplify you can use the application package as app id and configure this section in this way:
 
 ```java
-class AboutActivity : Activity() {
-
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-
-        val aboutViewBuilder = AboutViewBuilder()
-                // others settings...
-                .withAppId(this.applicationContext.packageName)
-
-        setContentView(aboutViewBuilder.build(this))
-    }
-}
+val aboutViewBuilder = AboutViewBuilder()
+          // others settings...
+          .withAppId(this.applicationContext.packageName)
 ```
 
 ### Additional buttons
@@ -43,19 +34,16 @@ class AboutActivity : Activity() {
 In addition to the standard buttons, additional custom buttons can be added easily. Here's how can add a button to view the application license:
 
 ```java
-val licenseButton = AboutButton(this)
-          .withText(R.string.license)
-          .withDrawable(R.drawable.license)
-          .withAction(View.OnClickListener {
-              // Open license dialog
-          })
-          .create()
+val licenseButton = AboutButtonBuilder()
+            .withText(R.string.license)
+            .withDrawable(R.drawable.license)
+            .withAction(View.OnClickListener {
+                // Open license dialog
+            })
 
 val aboutViewBuilder = AboutViewBuilder()
         // others settings...
         .withAdditionalAppButton(listOf(licenseButton))
-
-val aboutView = aboutViewBuilder.build(this)
 ```
 
 See [[Additional buttons]] page for more informations.

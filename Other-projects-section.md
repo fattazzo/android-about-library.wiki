@@ -10,7 +10,7 @@ This section display all information about your projects:
 
 and can be shown or hidden in this way
 ```java
-val aboutView = AboutView(this)
+val aboutViewBuilder = AboutViewBuilder()
         // others settings...
         .withOtherProjectsBox(true) // or false
 ```

@@ -32,17 +32,14 @@ The profile image is generated with [Gravatar](https://it.gravatar.com) with the
 Any ```AboutFab``` can be added as custom button with ```withAdditionalAuthorButtons```.
 
 ```java
-val customButton = AboutFab(this)
+val customButton = AboutFabBuilder()
           .withColor(R.color.green)
           .withDrawable(R.drawable.custom)
           .withUrl(MY_CUSTOM_URL)
-          .create()
 
 val aboutViewBuilder = AboutViewBuilder()
         // others settings...
-        .withAdditionalAuthorButtons(listOf(licenseButton))
-
-val aboutView = aboutViewBuilder.build(this)
+        .withAdditionalAuthorButtons(listOf(customButton))
 ```
 
 See [[Additional buttons]] page for more informations.

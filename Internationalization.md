@@ -5,7 +5,6 @@ The language in which all the information will be displayed can be configured in
 val aboutView = AboutViewBuilder()
         // others settings...
         .withLang("it") // it for italian language
-        .build(context)
 ```
 The default language configured is "**default**", see the next section to understand how to use the language codes.
 
