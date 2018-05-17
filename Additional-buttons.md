@@ -26,7 +26,7 @@ Available method configuration:
 | withFlatStyle | ```Boolean``` | Enable flat style * |
 | build | ```android.content.Context``` | Create the ```AboutButton``` |
 
-```withFlatStyle``` set on [[Main configuration]] will affect all the default buttons for the [[About this app section]] and [[Other projects section]] sections
+```withFlatStyle``` set on [[Main configuration]] will affect all the default buttons for the [[About this app section]] and [[Other projects section]].
 
 ### ```AboutFab```
 
