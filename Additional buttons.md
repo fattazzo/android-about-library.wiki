@@ -23,7 +23,10 @@ Available method configuration:
 | withDrawable | ```Int``` | Set left drawable with resource |
 | withAction |  ```View.OnClickListener``` | Action executed when the view is clicked |
 | withUrl | ```String``` | URL to open when the view is clicked |
+| withFlatStyle | ```Boolean``` | Enable flat style * |
 | build | ```android.content.Context``` | Create the ```AboutButton``` |
+
+```withFlatStyle``` set on [[Main configuration]] will affect all the default buttons for the [[About this app section]] and [[Other projects section]] sections
 
 ### ```AboutFab```
 
