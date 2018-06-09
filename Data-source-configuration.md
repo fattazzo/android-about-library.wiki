@@ -34,40 +34,331 @@ AboutViewBuilder().withInfo(Info())
 
 ## JSON format
 
-**Specification**
+**Schema (version draft-07)**
+
+<details><summary>Show/Hide</summary>
+<p>
+
 ```yaml
 {
-  "author": { #required
-    "name": {"type": "string"}, #required
-    "email": {"type": "string"}, #required
-    "github": {"type": "string"},
-    "facebook": {"type": "string"},
-    "twitter": {"type": "string"},
-    "googleplus": {"type": "string"},
-    "linkedin": {"type": "string"},
-    "website": {"type": "string"}
-  },
-  "projects": { #array required
-    "items": {
-      "id": {"type": "string"}, #required
-      "icon": {"type": "string"}, #required
-      "image": {"type": "string"},
-      "playStoreUrl": {"type": "string"},
-      "githubUrl": {"type": "string"},
-      "wikiUrl": {"type": "string"},
-      "appleStoreUrl": {"type": "string"},
-      "websiteUrl": {"type": "string"},
-      "i18n": { # array #required
-        "items":
-          "lang": {"type": "string"}, #required
-          "title": {"type": "string"}, #required
-          "description": {"type": "string"} #required
+  "$id": "http://example.com/example.json",
+  "type": "object",
+  "properties": {
+    "author": {
+      "$id": "/properties/author",
+      "type": "object",
+      "properties": {
+        "name": {
+          "$id": "/properties/author/properties/name",
+          "type": "string",
+          "title": "The Name",
+          "default": "",
+          "examples": [
+            "Gianluca Fattarsi"
+          ]
+        },
+        "email": {
+          "$id": "/properties/author/properties/email",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "The Email Schema ",
+          "default": null,
+          "examples": [
+            "fattazzo82@gmail.com"
+          ]
+        },
+        "github": {
+          "$id": "/properties/author/properties/github",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "The Github Schema ",
+          "default": null,
+          "examples": [
+            "https://github.com/fattazzo"
+          ]
+        },
+        "facebook": {
+          "$id": "/properties/author/properties/facebook",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "The Facebook Schema ",
+          "default": null,
+          "examples": [
+            "https://www.facebook.com/Fattazzo"
+          ]
+        },
+        "twitter": {
+          "$id": "/properties/author/properties/twitter",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "The Twitter Schema ",
+          "default": null,
+          "examples": [
+            null
+          ]
+        },
+        "googleplus": {
+          "$id": "/properties/author/properties/googleplus",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "The Googleplus Schema ",
+          "default": null,
+          "examples": [
+            "https://plus.google.com/+GianlucaFattarsi"
+          ]
+        },
+        "linkedin": {
+          "$id": "/properties/author/properties/linkedin",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "The Linkedin Schema ",
+          "default": null,
+          "examples": [
+            "https://www.linkedin.com/in/gianluca-fattarsi"
+          ]
+        },
+        "website": {
+          "$id": "/properties/author/properties/website",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "The Website Schema ",
+          "default": null,
+          "examples": [
+            null
+          ]
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    "projects": {
+      "$id": "/properties/projects",
+      "type": "array",
+      "items": {
+        "$id": "/properties/projects/items",
+        "type": "object",
+        "properties": {
+          "id": {
+            "$id": "/properties/projects/items/properties/id",
+            "type": "string",
+            "title": "The project unique Id",
+            "default": "",
+            "examples": [
+              "com.gmail.fattazzo.meteo"
+            ]
+          },
+          "icon": {
+            "$id": "/properties/projects/items/properties/icon",
+            "type": "string",
+            "title": "The Icon",
+            "default": "",
+            "examples": [
+              "https://lh5.ggpht.com/a9f5u65dd-GgFGbLaDO5XauCNcjtJqOkSDqR_xDJ9vbT4MqutzLz0dfsWBtGBH2Ij6sq=h150"
+            ]
+          },
+          "playStoreUrl": {
+            "$id": "/properties/projects/items/properties/playStoreUrl",
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "The Google Play Store url",
+            "default": null,
+            "examples": [
+              "https://play.google.com/store/apps/details?id=com.gmail.fattazzo.meteo"
+            ]
+          },
+          "githubUrl": {
+            "$id": "/properties/projects/items/properties/githubUrl",
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "The Github url",
+            "default": null,
+            "examples": [
+              "https://github.com/fattazzo/meteo"
+            ]
+          },
+          "wikiUrl": {
+            "$id": "/properties/projects/items/properties/wikiUrl",
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "The Wikiurl url",
+            "default": null,
+            "examples": [
+              "https://github.com/fattazzo/meteo/wiki"
+            ]
+          },
+          "appleStoreUrl": {
+            "$id": "/properties/projects/items/properties/appleStoreUrl",
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "The Apple Store url",
+            "default": null,
+            "examples": [
+              null
+            ]
+          },
+          "websiteUrl": {
+            "$id": "/properties/projects/items/properties/websiteUrl",
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "The Website url",
+            "default": null,
+            "examples": [
+              null
+            ]
+          },
+          "image": {
+            "$id": "/properties/projects/items/properties/image",
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "The main image",
+            "default": null,
+            "examples": [
+              "https://lh5.ggpht.com/xpKYeB9Nmbv2ZLDLPJT52hIpVoAAbPLAm-_jCPSTuFutNynZ6WYujmkWXcFiQjcQTRk=h250"
+            ]
+          },
+          "i18n": {
+            "$id": "/properties/projects/items/properties/i18n",
+            "type": "array",
+            "items": {
+              "$id": "/properties/projects/items/properties/i18n/items",
+              "type": "object",
+              "properties": {
+                "lang": {
+                  "$id": "/properties/projects/items/properties/i18n/items/properties/lang",
+                  "type": "string",
+                  "title": "The Language",
+                  "default": "default",
+                  "examples": [
+                    "default"
+                  ]
+                },
+                "title": {
+                  "$id": "/properties/projects/items/properties/i18n/items/properties/title",
+                  "type": "string",
+                  "title": "The Title",
+                  "default": "",
+                  "examples": [
+                    "Weather of Trentino"
+                  ]
+                },
+                "description": {
+                  "$id": "/properties/projects/items/properties/i18n/items/properties/description",
+                  "type": "string",
+                  "title": "The Description",
+                  "default": "",
+                  "examples": [
+                    "Weather information obtained through Forecasts and Planning Office of the Autonomous Province of Trento from site: http://dati.trentino.it provided by www.meteotrentino.it"
+                  ]
+                }
+              },
+              "required": [
+                "lang",
+                "title",
+                "description"
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "icon",
+          "i18n"
+        ]
       }
+    }
   }
 }
 ```
 
-**Example**
+</p>
+</details>
+
+<br><br>
+
+**Example file** 
+
+<details><summary>Show/Hide</summary>
+<p>
+
 ```javascript
 {
   "author": {
@@ -84,12 +375,12 @@ AboutViewBuilder().withInfo(Info())
     {
       "id": "com.gmail.fattazzo.meteo",
       "icon": "https://lh5.ggpht.com/a9f5u65dd-GgFGbLaDO5XauCNcjtJqOkSDqR_xDJ9vbT4MqutzLz0dfsWBtGBH2Ij6sq=h150",
-      "image" : "https://lh5.ggpht.com/xpKYeB9Nmbv2ZLDLPJT52hIpVoAAbPLAm-_jCPSTuFutNynZ6WYujmkWXcFiQjcQTRk=h250",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gmail.fattazzo.meteo",
       "githubUrl": "https://github.com/fattazzo/meteo",
       "wikiUrl": "https://github.com/fattazzo/meteo/wiki",
       "appleStoreUrl": null,
       "websiteUrl": null,
+      "image": "https://lh5.ggpht.com/xpKYeB9Nmbv2ZLDLPJT52hIpVoAAbPLAm-_jCPSTuFutNynZ6WYujmkWXcFiQjcQTRk=h250",
       "i18n": [
         {
           "lang": "default",
@@ -106,12 +397,12 @@ AboutViewBuilder().withInfo(Info())
     {
       "id": "com.gmail.fattazzo.formula1world",
       "icon": "https://raw.githubusercontent.com/wiki/fattazzo/total-gp-world/images/logo.png",
-      "image" : "https://lh3.googleusercontent.com/-x9tE1XBxqvwgKc6G6Syq1jU_gzkdMYaFWFyyuW4xT-lhOJdoaBBaZyOzeshn-WD9mQ=h250",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gmail.fattazzo.formula1world",
       "githubUrl": "https://github.com/fattazzo/total-gp-world",
       "wikiUrl": "https://github.com/fattazzo/total-gp-world/wiki",
       "appleStoreUrl": null,
       "websiteUrl": null,
+      "image": "https://lh3.googleusercontent.com/-x9tE1XBxqvwgKc6G6Syq1jU_gzkdMYaFWFyyuW4xT-lhOJdoaBBaZyOzeshn-WD9mQ=h250",
       "i18n": [
         {
           "lang": "default",
@@ -149,3 +440,10 @@ AboutViewBuilder().withInfo(Info())
   ]
 }
 ```
+
+</p>
+</details>
+
+<br><br>
+
+Data and schema can be validated online at [JSON Schema Validator](https://www.jsonschemavalidator.net/).
