@@ -193,10 +193,10 @@ AboutViewBuilder().withInfo(Info())
           "group": {
             "$id": "/properties/projects/items/properties/group",
             "enum": [
-              "app",
-              "web",
-              "library",
-              "other"
+              "APP",
+              "WEB",
+              "LIBRARY",
+              "OTHER"
             ],
             "title": "The Group",
             
@@ -389,7 +389,7 @@ AboutViewBuilder().withInfo(Info())
   "projects": [
     {
       "id": "com.gmail.fattazzo.meteo",
-      "group": "app",
+      "group": "APP",
       "icon": "https://lh5.ggpht.com/a9f5u65dd-GgFGbLaDO5XauCNcjtJqOkSDqR_xDJ9vbT4MqutzLz0dfsWBtGBH2Ij6sq=h150",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gmail.fattazzo.meteo",
       "githubUrl": "https://github.com/fattazzo/meteo",
@@ -412,7 +412,7 @@ AboutViewBuilder().withInfo(Info())
     },
     {
       "id": "com.gmail.fattazzo.formula1world",
-      "group": "app",
+      "group": "APP",
       "icon": "https://raw.githubusercontent.com/wiki/fattazzo/total-gp-world/images/logo.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gmail.fattazzo.formula1world",
       "githubUrl": "https://github.com/fattazzo/total-gp-world",
@@ -435,7 +435,7 @@ AboutViewBuilder().withInfo(Info())
     },
     {
       "id": "com.gmail.fattazzo.aboutlibrary",
-      "group": "library",
+      "group": "LIBRARY",
       "icon": "https://raw.githubusercontent.com/wiki/fattazzo/android-about-library/images/info.png",
       "playStoreUrl": null,
       "githubUrl": "https://github.com/fattazzo/android-about-library",
